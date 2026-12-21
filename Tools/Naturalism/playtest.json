@@ -1,0 +1,29 @@
+{
+  "level_reopened": true,
+  "actors": 381,
+  "instanced_groups": 256,
+  "instance_count": 18978,
+  "pawn_class": "BP_FirstPersonCharacter_C",
+  "spawn": [
+    -6860.0,
+    -320.0,
+    98.1499981880188
+  ],
+  "paused_on_entry": false,
+  "game_time_at_start": 1.3370164930820465,
+  "walking_test_cm": 8113.3,
+  "movement_mode": "<MovementMode.MOVE_WALKING: 1>",
+  "post_input_location": [
+    1252.5301836308845,
+    -429.68957145665064,
+    98.05136065954257
+  ],
+  "game_time_after_motion": 24.717805482447147,
+  "movement_test_passed": true,
+  "hedge_wall_blocked_capsule": true,
+  "forward_sweep_cm": 100.0,
+  "route_points_reached": 49,
+  "clearing_reached": true,
+  "passed": true,
+  "result": "Map and first-person spawn verified; capsule swept through village, forest, maze and clearing."
+}

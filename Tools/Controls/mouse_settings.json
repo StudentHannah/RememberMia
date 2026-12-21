@@ -1,0 +1,98 @@
+{
+  "IMC_Default": [
+    {
+      "action": "IA_Jump",
+      "key": "<Struct 'Key' (0xb206e0bbb48) {}>",
+      "modifiers": []
+    },
+    {
+      "action": "IA_Jump",
+      "key": "<Struct 'Key' (0xb20637d7bf8) {}>",
+      "modifiers": []
+    },
+    {
+      "action": "IA_Move",
+      "key": "<Struct 'Key' (0xb20637d7aa8) {}>",
+      "modifiers": [
+        "InputModifierSwizzleAxis"
+      ]
+    },
+    {
+      "action": "IA_Move",
+      "key": "<Struct 'Key' (0xb20637d79c8) {}>",
+      "modifiers": [
+        "InputModifierSwizzleAxis",
+        "InputModifierNegate"
+      ]
+    },
+    {
+      "action": "IA_Move",
+      "key": "<Struct 'Key' (0xb20637d7808) {}>",
+      "modifiers": [
+        "InputModifierNegate"
+      ]
+    },
+    {
+      "action": "IA_Move",
+      "key": "<Struct 'Key' (0xb20637d7a38) {}>",
+      "modifiers": []
+    },
+    {
+      "action": "IA_Move",
+      "key": "<Struct 'Key' (0xb20637d7728) {}>",
+      "modifiers": [
+        "InputModifierSwizzleAxis"
+      ]
+    },
+    {
+      "action": "IA_Move",
+      "key": "<Struct 'Key' (0xb20637d78e8) {}>",
+      "modifiers": [
+        "InputModifierSwizzleAxis",
+        "InputModifierNegate"
+      ]
+    },
+    {
+      "action": "IA_Move",
+      "key": "<Struct 'Key' (0xb20637d7648) {}>",
+      "modifiers": []
+    },
+    {
+      "action": "IA_Move",
+      "key": "<Struct 'Key' (0xb20637d7568) {}>",
+      "modifiers": [
+        "InputModifierNegate"
+      ]
+    },
+    {
+      "action": "IA_Move",
+      "key": "<Struct 'Key' (0xb20637d7338) {}>",
+      "modifiers": [
+        "InputModifierDeadZone",
+        "InputModifierScalar"
+      ]
+    },
+    {
+      "action": "IA_Look",
+      "key": "<Struct 'Key' (0xb20637d73a8) {}>",
+      "modifiers": [
+        "InputModifierDeadZone"
+      ]
+    }
+  ],
+  "IMC_MouseLook": [
+    {
+      "action": "IA_MouseLook",
+      "key": "<Struct 'Key' (0xb206e0bbba8) {}>",
+      "modifiers": [
+        "InputModifierNegate"
+      ]
+    }
+  ],
+  "previous_mouse_action_modifiers": [],
+  "new_mouse_scale": [
+    0.42,
+    0.42,
+    1.0
+  ]
+}
